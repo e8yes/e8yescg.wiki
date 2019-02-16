@@ -1,2 +1,2 @@
 # 1 path-space integration
-[[gallery/image1.png]]
+[![Alt text](gallery/image1.png?raw=true "Ray-cast tracer")]
